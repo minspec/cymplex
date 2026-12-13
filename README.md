@@ -29,6 +29,10 @@ Each note covers one question. Start with the one relevant to your change.
 | How can a developer trace a job across processes? | [Symple diagnostics](docs/direction/symple.md) |
 | Which failures should the implementation survive? | [Verification scenarios](docs/direction/verification.md) |
 
+## Contributing
+
+Start with [Contributing](CONTRIBUTING.md) for a first task, local agent setup, and what to verify before a pull request. [AGENTS.md](AGENTS.md) is the short guide for agents working in this repository.
+
 ## License
 
 [MIT](LICENSE)
